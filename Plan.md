@@ -1,4 +1,3 @@
-# Plan 
 ### 1. kostur , definisanje baze 
 ```
 * user: username, password , id , bool 
