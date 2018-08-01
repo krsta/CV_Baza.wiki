@@ -6,6 +6,7 @@
 * iskustvo: id, pocetak , kraj , ime_kompanije, opis pozicije
 * jezik: id , jezik , nivo
 * edukacija: osnovne, master, doktorske ( padajuci kad ih stikliras): ime, vrsta , id, pocetak , kraj, smer.
+* projekat: opis projekta , ime , id_student, godina
 ```
 2. login/register 
 3. ostavljanje podaktaka (CV)
